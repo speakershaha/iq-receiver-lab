@@ -1,0 +1,12 @@
+# Keep local signal files and exported rows outside the source tree.
+*.iq
+*.cf32
+*.cf32le
+*.raw
+*.bin
+*.wav
+*.sigmf-data
+*.sigmf-meta
+*.csv
+node_modules/
+.env*

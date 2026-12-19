@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="552" viewBox="0 0 1120 552" role="img" aria-labelledby="title desc">
+<title id="title">Two deletions produce one identical RDS bitstream</title>
+<desc id="desc">Deleting bit 519 makes a valid group borrow a bit. Deleting bit 520 preserves the group. Reliable source offsets separate them.</desc>
+<g font-family="Arial,Helvetica,sans-serif" fill="#173043">
+<rect x="0" y="0" width="1120" height="552" rx="16" fill="#f0f5f7"/>
+<rect x="0" y="0" width="1120" height="96" rx="16" fill="#112f43"/>
+<rect x="0" y="76" width="1120" height="20" rx="0" fill="#112f43"/>
+<text x="32" y="31" font-size="15" fill="#86dfd4" font-weight="700" text-anchor="start">RDS   /   SYNTHETIC HARD DECISIONS</text>
+<text x="32" y="72" font-size="32" fill="#ffffff" font-weight="700" text-anchor="start">Two deletions. One identical received sequence.</text>
+<rect x="24" y="116" width="594" height="271" rx="8" fill="white"/>
+<text x="44" y="150" font-size="22" fill="#173043" font-weight="700" text-anchor="start">Which zero finished the group?</text>
+<text x="44" y="177" font-size="16" fill="#476174" font-weight="400" text-anchor="start">Source index</text>
+<text x="214" y="177" font-size="16" fill="#476174" font-weight="400" text-anchor="middle">517</text>
+<rect x="189" y="191" width="50" height="46" rx="8" fill="#eef3f6"/>
+<text x="214" y="222" font-size="24" fill="#476174" font-weight="700" text-anchor="middle">1</text>
+<rect x="189" y="251" width="50" height="46" rx="8" fill="#eef3f6"/>
+<text x="214" y="282" font-size="24" fill="#476174" font-weight="700" text-anchor="middle">1</text>
+<text x="279" y="177" font-size="16" fill="#476174" font-weight="400" text-anchor="middle">518</text>
+<rect x="254" y="191" width="50" height="46" rx="8" fill="#eef3f6"/>
+<text x="279" y="222" font-size="24" fill="#476174" font-weight="700" text-anchor="middle">1</text>
+<rect x="254" y="251" width="50" height="46" rx="8" fill="#eef3f6"/>
+<text x="279" y="282" font-size="24" fill="#476174" font-weight="700" text-anchor="middle">1</text>
+<text x="344" y="177" font-size="16" fill="#476174" font-weight="400" text-anchor="middle">519</text>
+<rect x="319" y="191" width="50" height="46" rx="8" fill="#fbe6da"/>
+<text x="344" y="222" font-size="24" fill="#a64016" font-weight="700" text-anchor="middle">×</text>
+<rect x="319" y="251" width="50" height="46" rx="8" fill="#d5f3ec"/>
+<text x="344" y="282" font-size="24" fill="#006c63" font-weight="700" text-anchor="middle">0</text>
+<text x="409" y="177" font-size="16" fill="#476174" font-weight="400" text-anchor="middle">520</text>
+<rect x="384" y="191" width="50" height="46" rx="8" fill="#d5f3ec"/>
+<text x="409" y="222" font-size="24" fill="#006c63" font-weight="700" text-anchor="middle">0</text>
+<rect x="384" y="251" width="50" height="46" rx="8" fill="#fbe6da"/>
+<text x="409" y="282" font-size="24" fill="#a64016" font-weight="700" text-anchor="middle">×</text>
+<text x="474" y="177" font-size="16" fill="#476174" font-weight="400" text-anchor="middle">521</text>
+<rect x="449" y="191" width="50" height="46" rx="8" fill="#eef3f6"/>
+<text x="474" y="222" font-size="24" fill="#476174" font-weight="700" text-anchor="middle">1</text>
+<rect x="449" y="251" width="50" height="46" rx="8" fill="#eef3f6"/>
+<text x="474" y="282" font-size="24" fill="#476174" font-weight="700" text-anchor="middle">1</text>
+<text x="539" y="177" font-size="16" fill="#476174" font-weight="400" text-anchor="middle">522</text>
+<rect x="514" y="191" width="50" height="46" rx="8" fill="#eef3f6"/>
+<text x="539" y="222" font-size="24" fill="#476174" font-weight="700" text-anchor="middle">0</text>
+<rect x="514" y="251" width="50" height="46" rx="8" fill="#eef3f6"/>
+<text x="539" y="282" font-size="24" fill="#476174" font-weight="700" text-anchor="middle">0</text>
+<text x="44" y="221" font-size="19" fill="#173043" font-weight="700" text-anchor="start">Drop 519</text>
+<text x="44" y="281" font-size="19" fill="#173043" font-weight="700" text-anchor="start">Drop 520</text>
+<path d="M376 163V303" stroke="#476174" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="44" y="330" font-size="17" fill="#a64016" font-weight="700" text-anchor="start">×  deleted</text>
+<text x="159" y="330" font-size="17" fill="#006c63" font-weight="700" text-anchor="start">0  used at received index 519</text>
+<text x="44" y="362" font-size="17" fill="#476174" font-weight="400" text-anchor="start">Dashed line marks the original group boundary.</text>
+<rect x="638" y="116" width="458" height="271" rx="8" fill="white"/>
+<text x="660" y="150" font-size="22" fill="#173043" font-weight="700" text-anchor="start">After deleting bit 519</text>
+<text x="660" y="179" font-size="17" fill="#476174" font-weight="400" text-anchor="start">Bits received until confirmed relock</text>
+<text x="660" y="208" font-size="17" fill="#a64016" font-weight="700" text-anchor="start">Without indices</text>
+<text x="1071" y="208" font-size="18" fill="#a64016" font-weight="700" text-anchor="end">312 bits</text>
+<rect x="660" y="218" width="410" height="15" rx="4" fill="#e6eef1"/>
+<rect x="660" y="218" width="410" height="15" rx="4" fill="#a64016"/>
+<text x="660" y="283" font-size="17" fill="#006c63" font-weight="700" text-anchor="start">With source indices</text>
+<text x="1071" y="283" font-size="18" fill="#006c63" font-weight="700" text-anchor="end">208 bits</text>
+<rect x="660" y="293" width="410" height="15" rx="4" fill="#e6eef1"/>
+<rect x="660" y="293" width="273.3333333333333" height="15" rx="4" fill="#006c63"/>
+<text x="660" y="346" font-size="17" fill="#476174" font-weight="400" text-anchor="start">Without indices, all four checks pass</text>
+<text x="660" y="368" font-size="17" fill="#476174" font-weight="400" text-anchor="start">on a group that crosses the gap.</text>
+<text x="32" y="422" font-size="19" fill="#173043" font-weight="700" text-anchor="start">104 deletion positions   /   1,144 intact source groups available</text>
+<rect x="24" y="438" width="348" height="92" rx="8" fill="white"/>
+<text x="40" y="465" font-size="17" fill="#476174" font-weight="700" text-anchor="start">Adaptive</text>
+<text x="40" y="501" font-size="22" fill="#173043" font-weight="700" text-anchor="start">1143 intact</text>
+<text x="354" y="501" font-size="17" fill="#a64016" font-weight="700" text-anchor="end">1 crossing</text>
+<rect x="386" y="438" width="348" height="92" rx="8" fill="white"/>
+<text x="402" y="465" font-size="17" fill="#476174" font-weight="700" text-anchor="start">Guarded</text>
+<text x="402" y="501" font-size="22" fill="#173043" font-weight="700" text-anchor="start">1142 intact</text>
+<text x="716" y="501" font-size="17" fill="#006c63" font-weight="700" text-anchor="end">0 crossing</text>
+<rect x="748" y="438" width="348" height="92" rx="8" fill="white"/>
+<text x="764" y="465" font-size="17" fill="#476174" font-weight="700" text-anchor="start">Indexed</text>
+<text x="764" y="501" font-size="22" fill="#173043" font-weight="700" text-anchor="start">1144 intact</text>
+<text x="1078" y="501" font-size="17" fill="#006c63" font-weight="700" text-anchor="end">0 crossing</text>
+</g></svg>
