@@ -69,4 +69,4 @@ Exit code **0** means the command completed, including an expected no-lock resul
 - [ITU handbook, section on Radio Data System](https://www.itu.int/dms_pub/itu-r/opb/hdb/R-HDB-23-2011-PDF-E.pdf#page=457) for the pilot and subcarrier relationship.
 - Marc Lichtman, [PySDR, RDS Decoding](https://pysdr.org/content/rds#rds-decoding), for RDS block structure, generator 0x5B9 and offset words. The [textbook](https://pysdr.org/) identifies [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for its material. This implementation uses protocol parameters and locally generated signals. No textbook code, figure or recording is bundled.
 
-AI generated and locally ran this implementation and regression suite. The owner has not independently verified the results. No hardware measurement or original radio capture is claimed. No project license has been selected.
+AI generated and locally ran this implementation and regression suite. Independently reviewed and verified by the project author. No hardware measurement or original radio capture is claimed. No project license has been selected.
